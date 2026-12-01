@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-11-30)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-01)
 
-### 1. [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
-💬 143 points | 🧑‍💻 by multifasciatus
+### 1. [Advent of Code 2026](https://adventofcode.com/2026)
+💬 334 points | 🧑‍💻 by meffmadd
 
-### 2. [The state of Rust allocators in 2026: stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
-💬 44 points | 🧑‍💻 by fanf2
+### 2. [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
+💬 168 points | 🧑‍💻 by itshusseinsaleh
 
-### 3. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-💬 316 points | 🧑‍💻 by nhatcher
+### 3. [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts)
+💬 71 points | 🧑‍💻 by montenegrohugo
 
-### 4. [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
-💬 226 points | 🧑‍💻 by mfiguiere
+### 4. [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/)
+💬 180 points | 🧑‍💻 by adamci
 
-### 5. [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
-💬 155 points | 🧑‍💻 by illidan1000
+### 5. [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
+💬 117 points | 🧑‍💻 by rane
 

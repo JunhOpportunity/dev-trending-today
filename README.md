@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-01)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-02)
 
-### 1. [Advent of Code 2026](https://adventofcode.com/2026)
-💬 334 points | 🧑‍💻 by meffmadd
+### 1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+💬 1211 points | 🧑‍💻 by intunderflow
 
-### 2. [Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad](https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/)
-💬 168 points | 🧑‍💻 by itshusseinsaleh
+### 2. [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+💬 188 points | 🧑‍💻 by jvdheyden
 
-### 3. [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts)
-💬 71 points | 🧑‍💻 by montenegrohugo
+### 3. [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+💬 63 points | 🧑‍💻 by jekude
 
-### 4. [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/)
-💬 180 points | 🧑‍💻 by adamci
+### 4. [Apple honors Warren Buffett on their homepage](https://www.apple.com)
+💬 202 points | 🧑‍💻 by joshfraser
 
-### 5. [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)
-💬 117 points | 🧑‍💻 by rane
+### 5. [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+💬 107 points | 🧑‍💻 by gcmeplz
 

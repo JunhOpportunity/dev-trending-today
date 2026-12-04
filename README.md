@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-02)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-04)
 
-### 1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-💬 1211 points | 🧑‍💻 by intunderflow
+### 1. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
+💬 791 points | 🧑‍💻 by magru
 
-### 2. [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
-💬 188 points | 🧑‍💻 by jvdheyden
+### 2. [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
+💬 27 points | 🧑‍💻 by alwillis
 
-### 3. [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
-💬 63 points | 🧑‍💻 by jekude
+### 3. [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
+💬 188 points | 🧑‍💻 by latexr
 
-### 4. [Apple honors Warren Buffett on their homepage](https://www.apple.com)
-💬 202 points | 🧑‍💻 by joshfraser
+### 4. [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
+💬 341 points | 🧑‍💻 by lostmsu
 
-### 5. [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
-💬 107 points | 🧑‍💻 by gcmeplz
+### 5. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+💬 156 points | 🧑‍💻 by bobbitybobob
 

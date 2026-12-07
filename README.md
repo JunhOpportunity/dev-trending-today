@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-04)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-07)
 
-### 1. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
-💬 791 points | 🧑‍💻 by magru
+### 1. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
+💬 333 points | 🧑‍💻 by fireflysentinel
 
-### 2. [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
-💬 27 points | 🧑‍💻 by alwillis
+### 2. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+💬 868 points | 🧑‍💻 by iamjs
 
-### 3. [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
-💬 188 points | 🧑‍💻 by latexr
+### 3. [The software industry was built on a capability gap that no longer exists](https://blog.con.rs/2026/12/02/capability-gap.html)
+💬 37 points | 🧑‍💻 by conrs
 
-### 4. [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
-💬 341 points | 🧑‍💻 by lostmsu
+### 4. [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
+💬 117 points | 🧑‍💻 by teleforce
 
-### 5. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
-💬 156 points | 🧑‍💻 by bobbitybobob
+### 5. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
+💬 119 points | 🧑‍💻 by eatitraw
 

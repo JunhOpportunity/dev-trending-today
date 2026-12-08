@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-07)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-08)
 
-### 1. [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
-💬 333 points | 🧑‍💻 by fireflysentinel
+### 1. [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+💬 278 points | 🧑‍💻 by throwAwayXYZ69
 
-### 2. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
-💬 868 points | 🧑‍💻 by iamjs
+### 2. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+💬 1062 points | 🧑‍💻 by susam
 
-### 3. [The software industry was built on a capability gap that no longer exists](https://blog.con.rs/2026/12/02/capability-gap.html)
-💬 37 points | 🧑‍💻 by conrs
+### 3. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+💬 632 points | 🧑‍💻 by acossta
 
-### 4. [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
-💬 117 points | 🧑‍💻 by teleforce
+### 4. [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+💬 260 points | 🧑‍💻 by wglb
 
-### 5. [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
-💬 119 points | 🧑‍💻 by eatitraw
+### 5. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973)
+💬 729 points | 🧑‍💻 by dylanhouli
 

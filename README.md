@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-08)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-09)
 
-### 1. [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
-💬 278 points | 🧑‍💻 by throwAwayXYZ69
+### 1. [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
+💬 354 points | 🧑‍💻 by droidjj
 
-### 2. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
-💬 1062 points | 🧑‍💻 by susam
+### 2. [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+💬 140 points | 🧑‍💻 by datruck
 
-### 3. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
-💬 632 points | 🧑‍💻 by acossta
+### 3. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+💬 1087 points | 🧑‍💻 by ollin
 
-### 4. [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
-💬 260 points | 🧑‍💻 by wglb
+### 4. [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
+💬 81 points | 🧑‍💻 by azhenley
 
-### 5. [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973)
-💬 729 points | 🧑‍💻 by dylanhouli
+### 5. [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
+💬 68 points | 🧑‍💻 by signa11
 

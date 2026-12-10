@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-09)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-10)
 
-### 1. [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
-💬 354 points | 🧑‍💻 by droidjj
+### 1. [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+💬 892 points | 🧑‍💻 by hyperknot
 
-### 2. [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
-💬 140 points | 🧑‍💻 by datruck
+### 2. [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
+💬 349 points | 🧑‍💻 by qznc
 
-### 3. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
-💬 1087 points | 🧑‍💻 by ollin
+### 3. [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+💬 120 points | 🧑‍💻 by theanonymousone
 
-### 4. [The 10 Levels of Shader Math](https://fragcoord.xyz/t/tf1bv2g5)
-💬 81 points | 🧑‍💻 by azhenley
+### 4. [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
+💬 51 points | 🧑‍💻 by ishikawa
 
-### 5. [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
-💬 68 points | 🧑‍💻 by signa11
+### 5. [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+💬 529 points | 🧑‍💻 by janee
 

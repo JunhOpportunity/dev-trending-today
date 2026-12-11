@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-10)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-11)
 
-### 1. [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
-💬 892 points | 🧑‍💻 by hyperknot
+### 1. [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
+💬 748 points | 🧑‍💻 by theorchid
 
-### 2. [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
-💬 349 points | 🧑‍💻 by qznc
+### 2. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+💬 736 points | 🧑‍💻 by lxe
 
-### 3. [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
-💬 120 points | 🧑‍💻 by theanonymousone
+### 3. [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
+💬 216 points | 🧑‍💻 by notfried
 
-### 4. [Raspberry Pi 5 sees suspend to RAM support](https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/)
-💬 51 points | 🧑‍💻 by ishikawa
+### 4. [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
+💬 254 points | 🧑‍💻 by ftchd
 
-### 5. [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
-💬 529 points | 🧑‍💻 by janee
+### 5. [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
+💬 167 points | 🧑‍💻 by Bluestein
 

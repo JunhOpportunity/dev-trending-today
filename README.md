@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-11)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-14)
 
-### 1. [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
-💬 748 points | 🧑‍💻 by theorchid
+### 1. [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+💬 328 points | 🧑‍💻 by dares2573
 
-### 2. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
-💬 736 points | 🧑‍💻 by lxe
+### 2. [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
+💬 522 points | 🧑‍💻 by tadhglewis
 
-### 3. [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
-💬 216 points | 🧑‍💻 by notfried
+### 3. [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+💬 144 points | 🧑‍💻 by paulgdp
 
-### 4. [DeepSeek weighs $250B IPO, filing by February](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
-💬 254 points | 🧑‍💻 by ftchd
+### 4. [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
+💬 51 points | 🧑‍💻 by PortableCode
 
-### 5. [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
-💬 167 points | 🧑‍💻 by Bluestein
+### 5. [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)
+💬 530 points | 🧑‍💻 by lumpa
 

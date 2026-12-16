@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-15)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-16)
 
-### 1. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
-💬 939 points | 🧑‍💻 by edent
+### 1. [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+💬 73 points | 🧑‍💻 by mbekhit
 
-### 2. [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
-💬 65 points | 🧑‍💻 by rfgplk
+### 2. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
+💬 54 points | 🧑‍💻 by Ericuka
 
-### 3. [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
-💬 82 points | 🧑‍💻 by jo3_l
+### 3. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+💬 740 points | 🧑‍💻 by zdw
 
-### 4. [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)
-💬 312 points | 🧑‍💻 by akapadia4
+### 4. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+💬 2243 points | 🧑‍💻 by edent
 
-### 5. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
-💬 145 points | 🧑‍💻 by technics256
+### 5. [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+💬 251 points | 🧑‍💻 by notfried
 

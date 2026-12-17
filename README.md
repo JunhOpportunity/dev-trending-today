@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-16)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-17)
 
-### 1. [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
-💬 73 points | 🧑‍💻 by mbekhit
+### 1. [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
+💬 915 points | 🧑‍💻 by slopinthebag
 
-### 2. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
-💬 54 points | 🧑‍💻 by Ericuka
+### 2. [The end of Anna's Archive](https://annas-archive.gl/)
+💬 2718 points | 🧑‍💻 by jarboot
 
-### 3. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
-💬 740 points | 🧑‍💻 by zdw
+### 3. [Own Your Phone](https://www.ownyourphone.org/)
+💬 897 points | 🧑‍💻 by todsacerdoti
 
-### 4. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
-💬 2243 points | 🧑‍💻 by edent
+### 4. [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
+💬 251 points | 🧑‍💻 by MarcScott
 
-### 5. [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-💬 251 points | 🧑‍💻 by notfried
+### 5. [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
+💬 105 points | 🧑‍💻 by wondersky
 

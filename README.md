@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-17)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-18)
 
-### 1. [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
-💬 915 points | 🧑‍💻 by slopinthebag
+### 1. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+💬 1123 points | 🧑‍💻 by terramex
 
-### 2. [The end of Anna's Archive](https://annas-archive.gl/)
-💬 2718 points | 🧑‍💻 by jarboot
+### 2. [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+💬 1374 points | 🧑‍💻 by laurex
 
-### 3. [Own Your Phone](https://www.ownyourphone.org/)
-💬 897 points | 🧑‍💻 by todsacerdoti
+### 3. [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
+💬 151 points | 🧑‍💻 by nreece
 
-### 4. [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
-💬 251 points | 🧑‍💻 by MarcScott
+### 4. [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+💬 317 points | 🧑‍💻 by mahmoudimus
 
-### 5. [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
-💬 105 points | 🧑‍💻 by wondersky
+### 5. [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
+💬 865 points | 🧑‍💻 by wondersky
 

@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-18)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-21)
 
-### 1. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-💬 1123 points | 🧑‍💻 by terramex
+### 1. [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)
+💬 752 points | 🧑‍💻 by v_e_r_n_e
 
-### 2. [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
-💬 1374 points | 🧑‍💻 by laurex
+### 2. [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)
+💬 371 points | 🧑‍💻 by zanek
 
-### 3. [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)
-💬 151 points | 🧑‍💻 by nreece
+### 3. [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+💬 125 points | 🧑‍💻 by nreece
 
-### 4. [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
-💬 317 points | 🧑‍💻 by mahmoudimus
+### 4. [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
+💬 45 points | 🧑‍💻 by el_io
 
-### 5. [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
-💬 865 points | 🧑‍💻 by wondersky
+### 5. [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
+💬 586 points | 🧑‍💻 by sdko
 

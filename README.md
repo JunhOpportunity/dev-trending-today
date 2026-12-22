@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-21)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-22)
 
-### 1. [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)
-💬 752 points | 🧑‍💻 by v_e_r_n_e
+### 1. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
+💬 1571 points | 🧑‍💻 by ubutler
 
-### 2. [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)
-💬 371 points | 🧑‍💻 by zanek
+### 2. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+💬 377 points | 🧑‍💻 by 0xbadcafebee
 
-### 3. [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
-💬 125 points | 🧑‍💻 by nreece
+### 3. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+💬 393 points | 🧑‍💻 by tocariimaa
 
-### 4. [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
-💬 45 points | 🧑‍💻 by el_io
+### 4. [Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+💬 22 points | 🧑‍💻 by hoodied
 
-### 5. [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
-💬 586 points | 🧑‍💻 by sdko
+### 5. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+💬 1110 points | 🧑‍💻 by _hmj
 

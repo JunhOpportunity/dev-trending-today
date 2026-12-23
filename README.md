@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-22)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-23)
 
-### 1. ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
-💬 1571 points | 🧑‍💻 by ubutler
+### 1. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+💬 1292 points | 🧑‍💻 by iamronaldo
 
-### 2. [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
-💬 377 points | 🧑‍💻 by 0xbadcafebee
+### 2. [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
+💬 46 points | 🧑‍💻 by pentagrama
 
-### 3. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
-💬 393 points | 🧑‍💻 by tocariimaa
+### 3. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
+💬 666 points | 🧑‍💻 by surprisetalk
 
-### 4. [Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
-💬 22 points | 🧑‍💻 by hoodied
+### 4. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
+💬 1410 points | 🧑‍💻 by notfried
 
-### 5. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-💬 1110 points | 🧑‍💻 by _hmj
+### 5. [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+💬 23 points | 🧑‍💻 by BOOSTERHIDROGEN
 

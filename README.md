@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-23)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-24)
 
-### 1. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
-💬 1292 points | 🧑‍💻 by iamronaldo
+### 1. [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+💬 272 points | 🧑‍💻 by frabjoused
 
-### 2. [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
-💬 46 points | 🧑‍💻 by pentagrama
+### 2. [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
+💬 567 points | 🧑‍💻 by carnevalem
 
-### 3. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)
-💬 666 points | 🧑‍💻 by surprisetalk
+### 3. [Shellvetica](https://eieio.games/shellvetica/)
+💬 1001 points | 🧑‍💻 by samwho
 
-### 4. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)
-💬 1410 points | 🧑‍💻 by notfried
+### 4. [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
+💬 74 points | 🧑‍💻 by rbanffy
 
-### 5. [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
-💬 23 points | 🧑‍💻 by BOOSTERHIDROGEN
+### 5. [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+💬 351 points | 🧑‍💻 by seizethecheese
 

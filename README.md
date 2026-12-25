@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-24)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-25)
 
-### 1. [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
-💬 272 points | 🧑‍💻 by frabjoused
+### 1. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+💬 1293 points | 🧑‍💻 by jorispeeters
 
-### 2. [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
-💬 567 points | 🧑‍💻 by carnevalem
+### 2. [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+💬 72 points | 🧑‍💻 by nithinbekal
 
-### 3. [Shellvetica](https://eieio.games/shellvetica/)
-💬 1001 points | 🧑‍💻 by samwho
+### 3. [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+💬 881 points | 🧑‍💻 by abalashov
 
-### 4. [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps)
-💬 74 points | 🧑‍💻 by rbanffy
+### 4. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
+💬 430 points | 🧑‍💻 by amlweems
 
-### 5. [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
-💬 351 points | 🧑‍💻 by seizethecheese
+### 5. [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
+💬 52 points | 🧑‍💻 by deepspace
 

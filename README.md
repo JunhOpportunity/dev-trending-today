@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-25)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-28)
 
-### 1. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
-💬 1293 points | 🧑‍💻 by jorispeeters
+### 1. [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
+💬 331 points | 🧑‍💻 by cwaffles
 
-### 2. [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
-💬 72 points | 🧑‍💻 by nithinbekal
+### 2. [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+💬 115 points | 🧑‍💻 by pavel_lishin
 
-### 3. [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
-💬 881 points | 🧑‍💻 by abalashov
+### 3. [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+💬 1292 points | 🧑‍💻 by joshstrange
 
-### 4. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-💬 430 points | 🧑‍💻 by amlweems
+### 4. [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+💬 717 points | 🧑‍💻 by stefan_
 
-### 5. [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
-💬 52 points | 🧑‍💻 by deepspace
+### 5. [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
+💬 31 points | 🧑‍💻 by ircompute
 

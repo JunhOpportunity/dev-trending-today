@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-28)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-29)
 
-### 1. [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
-💬 331 points | 🧑‍💻 by cwaffles
+### 1. [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+💬 376 points | 🧑‍💻 by matthieu_bl
 
-### 2. [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
-💬 115 points | 🧑‍💻 by pavel_lishin
+### 2. [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+💬 41 points | 🧑‍💻 by frostbyte64
 
-### 3. [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
-💬 1292 points | 🧑‍💻 by joshstrange
+### 3. [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
+💬 25 points | 🧑‍💻 by the-mitr
 
-### 4. [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
-💬 717 points | 🧑‍💻 by stefan_
+### 4. [Humane](https://www.yanirnulman.com/humane)
+💬 154 points | 🧑‍💻 by jxmorris12
 
-### 5. [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
-💬 31 points | 🧑‍💻 by ircompute
+### 5. [Claymation with Three.js](https://github.com/fournarin/claymation)
+💬 772 points | 🧑‍💻 by _doctor_love
 

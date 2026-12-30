@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-29)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-30)
 
-### 1. [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
-💬 376 points | 🧑‍💻 by matthieu_bl
+### 1. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+💬 945 points | 🧑‍💻 by MrFinch
 
-### 2. [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
-💬 41 points | 🧑‍💻 by frostbyte64
+### 2. [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+💬 448 points | 🧑‍💻 by ex-aws-dude
 
-### 3. [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
-💬 25 points | 🧑‍💻 by the-mitr
+### 3. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+💬 1617 points | 🧑‍💻 by acossta
 
-### 4. [Humane](https://www.yanirnulman.com/humane)
-💬 154 points | 🧑‍💻 by jxmorris12
+### 4. [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+💬 218 points | 🧑‍💻 by notfried
 
-### 5. [Claymation with Three.js](https://github.com/fournarin/claymation)
-💬 772 points | 🧑‍💻 by _doctor_love
+### 5. [France's National Assembly website defaced](https://www.assemblee-nationale.fr/)
+💬 47 points | 🧑‍💻 by LelouBil
 

@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-30)
+# 📰 오늘의 개발 트렌드 (Updated: 2026-12-31)
 
-### 1. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
-💬 945 points | 🧑‍💻 by MrFinch
+### 1. [Request Your Claude Data](https://declauding.org/)
+💬 127 points | 🧑‍💻 by leventhorizon
 
-### 2. [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
-💬 448 points | 🧑‍💻 by ex-aws-dude
+### 2. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+💬 466 points | 🧑‍💻 by jacobedawson
 
-### 3. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-💬 1617 points | 🧑‍💻 by acossta
+### 3. [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
+💬 55 points | 🧑‍💻 by galshaya
 
-### 4. [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
-💬 218 points | 🧑‍💻 by notfried
+### 4. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+💬 1045 points | 🧑‍💻 by frabjoused
 
-### 5. [France's National Assembly website defaced](https://www.assemblee-nationale.fr/)
-💬 47 points | 🧑‍💻 by LelouBil
+### 5. [Computer, Please](https://computerplease.dev/)
+💬 114 points | 🧑‍💻 by handfuloflight
 

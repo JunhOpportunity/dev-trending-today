@@ -8,20 +8,20 @@ node.js
 - 매일 업데이트 외에 매 달 트렌드 내용도 정리
 ---
 
-# 📰 오늘의 개발 트렌드 (Updated: 2026-12-31)
+# 📰 오늘의 개발 트렌드 (Updated: 2027-01-01)
 
-### 1. [Request Your Claude Data](https://declauding.org/)
-💬 127 points | 🧑‍💻 by leventhorizon
+### 1. [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
+💬 191 points | 🧑‍💻 by rzk
 
-### 2. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-💬 466 points | 🧑‍💻 by jacobedawson
+### 2. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
+💬 753 points | 🧑‍💻 by jasondavies
 
-### 3. [We live in a poorly written sci-fi movie](https://galshaya.com/sci-fi)
-💬 55 points | 🧑‍💻 by galshaya
+### 3. [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/)
+💬 45 points | 🧑‍💻 by momentmaker
 
-### 4. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
-💬 1045 points | 🧑‍💻 by frabjoused
+### 4. [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+💬 31 points | 🧑‍💻 by Curiositry
 
-### 5. [Computer, Please](https://computerplease.dev/)
-💬 114 points | 🧑‍💻 by handfuloflight
+### 5. [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom)
+💬 48 points | 🧑‍💻 by saikatsg
 
